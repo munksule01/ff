@@ -1,0 +1,17 @@
+{
+  "name": "SmartTrash - Waste Collection for Accra",
+  "short_name": "SmartTrash",
+  "description": "Connecting Accra's waste collectors and residents for fair, reliable waste collection",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2E7D32",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
